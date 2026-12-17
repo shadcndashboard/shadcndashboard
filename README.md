@@ -1,6 +1,6 @@
 <p align="center">
    <a href="https://shadcndashboard.dev" target="_blank">
-      <img src="https://shadcndashboard-demo.vercel.app/images/logos/logoicon.svg" alt="shadcndashboard-logo" width="50px" height="50px">
+      <img src="public/images/logoicon.svg" alt="shadcndashboard-logo" width="50px" height="50px">
    </a>
 </p>
 
@@ -14,7 +14,7 @@
 
 <!-- ![GitHub](https://img.shields.io/github/license/shadcndashboard/shadcndashboard) ![GitHub issues](https://img.shields.io/github/issues/shadcndashboard/shadcndashboard) ![GitHub closed issues](https://img.shields.io/github/issues-closed/shadcndashboard/shadcndashboard) ![Twitter Follow](https://img.shields.io/twitter/follow/shadcndashboard?style=social) -->
 
-<kbd>[![Shadcn Dashboard - Demo Screenshot](https://shadcndashboard-demo.vercel.app/OG-Image.png)](https://shadcndashboard.dev)</kbd>
+<kbd>[![Shadcn Dashboard - Demo Screenshot](public/images/homepage.webp)](https://shadcndashboard.dev)</kbd>
 
 ## Introduction 📊
 
@@ -202,7 +202,7 @@ Please refer to the [CHANGELOG file](CHANGELOG.md). We add detailed release note
 <br />
 
 <a href="https://shadcndashboard.dev" target="_blank">
-  <img src="https://shadcndashboard.dev/images/og-image/homepage.webp" alt="shadcndashboard banner" width="1200">
+  <img src="public/images/homepage.webp" alt="shadcndashboard banner" width="1200">
 </a>
 
 <p>
